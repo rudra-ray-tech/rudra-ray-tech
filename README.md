@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B3D91,100:2563EB&height=200&section=header&text=Rudraprasad%20Ray&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Cloud%20%26%20DevOps%20Engineer&descAlignY=55&descSize=18"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Linux+%7C+Terraform;Docker+%7C+Python+%7C+Git;Building+Real-World+Cloud+Projects" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Linux+%7C+Terraform;Docker+%7C+Python+%7C+Git;Building+Real-World+Cloud+Projects" alt="Typing SVG"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cloud+%26+DevOps+Engineer;AWS+%7C+Linux+%7C+Terraform;Docker+%7C+Python+%7C+Git;Building+Real-World+Cloud+Projects" alt="Typing Animation"/>
 
 </div>
 
