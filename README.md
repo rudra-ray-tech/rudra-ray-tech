@@ -48,3 +48,10 @@ Learning Cloud Computing, DevOps and Multi-Cloud Technologies 🚀
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## 🐍 My GitHub Contribution Animation
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rudra-ray-tech/rudra-ray-tech/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
